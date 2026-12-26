@@ -1,0 +1,30 @@
+# All generated runs, including microphone recordings
+/rerun/
+/local-audio/
+*.wav
+*.WAV
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.webm
+
+# Python environments, caches and build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+
+# Local credentials, editor settings and archives
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip

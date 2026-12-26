@@ -1,0 +1,3 @@
+source,receiver,rf_mhz,seconds,input_snr_db,offset_hz,estimate_hz,audio_snr_db,inr_db,seed,frame_samples_16k
+west,east,915,4.0,21.178635,-915,-915.000098,24.083641,-10.0,342,66560
+east,west,2450,4.0,16.623735,2450,2450.000422,19.493869,-10.0,342,66560

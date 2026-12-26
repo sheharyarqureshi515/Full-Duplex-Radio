@@ -1,0 +1,18 @@
+﻿Component / manufacturer,Part number or model,Quantity,Unit price (USD),Total (USD),Supplier listing,Price review dates
+"AD9363 SDR module, Analog Devices",ADALM-PLUTO,2,253.32,506.64,https://www.digikey.com/en/products/detail/analog-devices-inc/ADALM-PLUTO/6624230,"December 13–14, 2026"
+"Embedded host, Raspberry Pi","SC0193(13), Pi 4B, 2 GB",2,67.50,135.00,https://www.digikey.com/en/products/detail/raspberry-pi/SC0193-13/29190229,"December 13–14, 2026"
+"USB headset, Logitech",981-000014 (H390),2,20.99,41.98,https://www.staples.com/logitech-h390-computer-headset-over-the-head-black-981-000014/product_710265,"December 13–14, 2026"
+"915 MHz BPF, Mini-Circuits",ZX75BP-915-S+,2,112.40,224.80,https://www.minicircuits.com/WebStore/dashboard.html?model=ZX75BP-915-S%2B,"December 13–14, 2026"
+"915 MHz LPF, Mini-Circuits",VLF-1200+,2,33.81,67.62,https://www.minicircuits.com/WebStore/dashboard.html?model=VLF-1200%2B,"December 13–14, 2026"
+"2.45 GHz BPF, Mini-Circuits",ZFBP-2400-S+,2,67.68,135.36,https://www.minicircuits.com/WebStore/dashboard.html?model=ZFBP-2400-S%2B,"December 13–14, 2026"
+"915 MHz 8 dBi panel, Fairview",FM51FP1005-1,2,169.64,339.28,https://www.digikey.com/en/products/detail/fairview-microwave/FM51FP1005-1/22220516,"December 13–14, 2026"
+"2.45 GHz 8 dBi panel, L-com",HG2409P-NF,2,98.27,196.54,https://www.digikey.com/en/products/detail/l-com/HG2409P-NF/21288806,"December 13–14, 2026"
+"N-female/SMA-male adapter, Pasternack",PE9082,2,80.57,161.14,https://www.digikey.com/en/products/detail/pasternack/PE9082/21343711,"December 13–14, 2026"
+"50 Ω SMA–SMA cable, Mini-Circuits",141-12SM+,2,17.13,34.26,https://www.minicircuits.com/WebStore/dashboard.html?model=141-12SM%2B,"December 13–14, 2026"
+"50 Ω SMA–N cable, Mini-Circuits",141-12SMNM+,2,31.71,63.42,https://www.minicircuits.com/WebStore/dashboard.html?model=141-12SMNM%2B,"December 13–14, 2026"
+"Host 15 W USB-C supply, Raspberry Pi",SC0218 (US),2,8.00,16.00,https://www.mouser.com/en/ProductDetail/Raspberry-Pi/SC0218?qs=T%252BzbugeAwjigiNOW4n9AiA%3D%3D,"December 13–14, 2026"
+"SDR 12.5 W supply, Raspberry Pi",SC0623 (US),2,8.00,16.00,https://www.digikey.com/en/products/detail/raspberry-pi/SC0623/15298153,"December 13–14, 2026"
+"32 GB microSD, SanDisk Ultra",SDSQUA4-032G-GN6MA,2,29.00,58.00,https://www.newegg.com/sandisk-32gb-microsdhc/p/0DF-0005-01T41?Item=0DF-0005-01T23,"December 13–14, 2026"
+Estimated two-station subtotal,,,,1996.04,,
+Contingency (15%),,,,299.41,,
+Estimated total,,,,2295.45,,
