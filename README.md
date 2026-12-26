@@ -1,6 +1,6 @@
 # Full-Duplex Radio Design and Simulation
 
-Can two people 1.1 km apart on Stony Brook University's campus talk and listen at the same time? I designed a two-station radio and wrote a Python simulation to test how well it could recover speech when the receivers were slightly out of tune.
+I designed a two-station radio and wrote a Python simulation to test how well it could recover speech when the receivers were slightly out of tune.
 
 **Both simulated paths exceeded the 15 dB audio target.** A separate check showed that the 2.45 GHz receiver had only 1.21 dB of input margin after accounting for interference.
 
